@@ -1,0 +1,26 @@
+# Node
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# logs
+logs/
+*.log
+
+# env files
+.env
+.env.local
+
+# build artifacts
+dist/
+build/
+
+# Hardhat
+artifacts/
+cache/
+
+# OS
+.DS_Store
+Thumbs.db

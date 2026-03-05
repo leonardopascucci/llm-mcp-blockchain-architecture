@@ -1,0 +1,59 @@
+LLM – MCP – Blockchain Architecture
+
+Questo progetto è stato sviluppato come prototipo per la tesi.  
+L'obiettivo è studiare come un Large Language Model (LLM) possa interagire con una blockchain in modo controllato e sicuro.
+
+L’idea principale è inserire un layer intermedio chiamato MCP Server che si occupa di gestire e controllare tutte le operazioni verso la blockchain.
+
+Architettura del sistema
+
+Utente
+↓
+Frontend
+↓
+LLM Runner
+↓
+MCP Server
+↓
+Blockchain (smart contract)
+
+Ruolo dei componenti
+
+Frontend  
+Interfaccia web per l’utente.
+
+LLM Runner  
+Interpreta le richieste in linguaggio naturale e decide quale tool utilizzare.
+
+MCP Server  
+È il componente centrale. Si occupa di:
+- validazione degli input
+- controllo delle operazioni consentite
+- firma delle transazioni
+- gestione dei nonce
+- audit logging
+- controllo del carico
+
+Smart Contract  
+Contiene la logica applicativa sulla blockchain.
+
+Tecnologie utilizzate
+
+Node.js  
+Next.js  
+Hardhat  
+Solidity  
+
+Scopo del progetto
+
+Mostrare come sia possibile separare:
+- interpretazione semantica (LLM)
+- esecuzione delle operazioni sulla blockchain
+
+in modo da mantenere controllo, sicurezza e tracciabilità delle operazioni.
+
+Il repository contiene:
+- frontend
+- MCP server
+- smart contract
+- script di benchmark
